@@ -1,0 +1,76 @@
+/*
+ * Estilos Globais para o site Elevate Homes
+ * Baseado na tipografia e paleta de cores do Brand Board Kit.
+ */
+
+/* -------------------------------
+ * Paleta de Cores
+ * Definidas como variáveis CSS para fácil uso.
+ * ------------------------------- */
+ :root {
+  --color-black: #000000;
+  --color-grey: #a09e85;
+  --color-light-grey: #ecece7;
+  --color-yellow: #cfc658;
+}
+
+/* -------------------------------
+ * Tipografia
+ * Importa as novas fontes
+ * ------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-light-grey);
+  color: var(--color-black);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -------------------------------
+ * Reset Básico
+ * Remove margens e padding padrão para consistência.
+ * ------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* -------------------------------
+ * Estilos de Títulos
+ * Usa a fonte Playfair Display para títulos.
+ * ------------------------------- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--color-black);
+  line-height: 1.2;
+}
+
+/* -------------------------------
+ * Estilos de Links
+ * Alinhamento com a paleta de cores da marca.
+ * ------------------------------- */
+a {
+  text-decoration: none;
+  color: var(--color-black);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-grey);
+}
+
+
+/* -------------------------------
+ * Container Global para Conteúdo
+ * ------------------------------- */
+ .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

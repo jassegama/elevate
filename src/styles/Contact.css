@@ -1,0 +1,119 @@
+.contact-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 4rem auto;
+  gap: 3rem;
+  padding: 0 1rem;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.contact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  margin-top: 3rem;
+}
+
+.contact-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  color: var(--color-grey);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-item .icon {
+  font-size: 1.5rem;
+  color: var(--color-black);
+}
+
+.contact-form-container {
+  flex: 1;
+  min-width: 300px;
+  background-color: #fff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  margin-top: 3rem;
+  margin-bottom: 9rem;
+}
+
+.contact-form .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--color-black);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--color-light-grey);
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  background-color: #f9f9f9;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--color-grey);
+}
+
+.submit-button {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--color-black);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: var(--color-grey);
+}
+
+@media (max-width: 768px) {
+  .contact-page {
+    flex-direction: column;
+    margin: 2rem auto;
+  }
+
+  .contact-info,
+  .contact-form-container {
+    min-width: unset;
+    width: 100%;
+  }
+}

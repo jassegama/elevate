@@ -1,0 +1,69 @@
+.about {
+  padding: 6rem 2rem;
+  background: #f9f9f9;
+  color: #111;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 3rem; /* Aumenta o tamanho para mais impacto */
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600; /* Lora, na verdade, já tem peso 600 */
+  color: #222;
+}
+
+.about-intro {
+  font-size: 1.2rem;
+  max-width: 800px;
+  margin: 0 auto 3rem auto;
+  line-height: 1.8;
+  color: #555;
+  font-family: 'Lora', serif; /* Deixa o parágrafo mais elegante */
+}
+
+.values {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.value-card {
+  background: #fff;
+  padding: 2.5rem; /* Aumenta o espaçamento interno */
+  border-radius: 8px; /* Cantos mais suaves e modernos */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra mais sutil */
+  border: 1px solid #eee; /* Adiciona uma borda fina */
+  flex: 1 1 250px;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.value-card strong {
+  display: block;
+  font-size: 1.4rem; /* Aumenta o tamanho do título do card */
+  margin-bottom: 0.8rem;
+  color: #222;
+  font-family: 'Lora', serif; /* Usa a fonte mais elegante */
+}
+
+.value-card p {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Efeito hover refinado */
+.value-card:hover {
+  transform: translateY(-8px); /* Levanta o card */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Sombra mais forte */
+}
+
+@media (max-width: 768px) {
+  .about h2 {
+    font-size: 2.5rem;
+  }
+}

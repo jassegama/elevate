@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.3e58cbad.css",
+    "main.js": "/static/js/main.e5c0c2fa.js",
+    "static/media/projeto1.jpg": "/static/media/projeto1.b078e8fea6a52e60270a.jpg",
+    "static/media/projeto3-3.jpeg": "/static/media/projeto3-3.d0edfff2fdd779217465.jpeg",
+    "static/media/projeto2-3.jpeg": "/static/media/projeto2-3.8c08bd21d34121d8c649.jpeg",
+    "static/media/projeto3.jpg": "/static/media/projeto3.253b7d78d1243fcdde50.jpg",
+    "static/media/projeto3-2.jpeg": "/static/media/projeto3-2.f7833ae63e85391630ae.jpeg",
+    "static/media/logo-black.png": "/static/media/logo-black.a8538145e2ffb633957b.png",
+    "static/media/projeto1-3.jpeg": "/static/media/projeto1-3.bd166c195a8b3dd30043.jpeg",
+    "static/media/projeto1-2.jpeg": "/static/media/projeto1-2.a26a61ad3611b7dbd5d2.jpeg",
+    "static/media/projeto2-2.jpeg": "/static/media/projeto2-2.20595d1fcaed64f8be86.jpeg",
+    "static/media/projeto2.jpg": "/static/media/projeto2.c9a5cd24184152605a8a.jpg",
+    "static/media/logo-white.png": "/static/media/logo-white.53356306e88f1540e30c.png",
+    "index.html": "/index.html",
+    "main.3e58cbad.css.map": "/static/css/main.3e58cbad.css.map",
+    "main.e5c0c2fa.js.map": "/static/js/main.e5c0c2fa.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3e58cbad.css",
+    "static/js/main.e5c0c2fa.js"
+  ]
+}
